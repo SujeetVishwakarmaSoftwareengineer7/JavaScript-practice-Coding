@@ -39,3 +39,11 @@ const myfunction = function() {
 
 console.log(typeof myfunction
 );
+
+////////////////////////////////////////////////////////////
+
+// stackand heap memory
+
+// primitive = heap
+// non primitive =  heap ( non-   p rimive af this isthe main type and this);
+
