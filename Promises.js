@@ -2,12 +2,12 @@ let promish = new Promise((resolve, reject) => {
     console.log("i ma a new promish")
     resolve("sucess")
 })  
-
+// changes  
 function getdata(dataid, getnextdata) {
     return new Promise((resolve, reject) => {
-        setTimeout(() => {
+         setTimeout(() => {
             console.log("data", dataid);
-            if (getnextdata) {
+            if(getnextdata) {
                 getnextdata();
             }
         }, 2000);
