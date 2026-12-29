@@ -12,6 +12,6 @@ function  getdata(dataid, getnextdata) {
             if(getnextdata) {
                 getnextdata();
             }
-        }, 2000);
+         }, 2000);
     })
 }
