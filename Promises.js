@@ -8,7 +8,7 @@ let promish = new Promise((resolve, reject) => {
 function  getdata(dataid, getnextdata) {
     return new Promise((resolve, reject) => {
          setTimeout(() => {
-            console.log("data", dataid);
+             console.log("data", dataid);
             if(getnextdata) {
                 getnextdata();
             }
